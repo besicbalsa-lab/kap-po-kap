@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="sr-ME">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062c31">
+  <meta name="description" content="KapPoKap – edukativna veb-aplikacija za evidenciju potrošnje vode u turističkim objektima.">
+  <title>KapPoKap — pametnija potrošnja vode</title>
+  <style>
+:root{--ink:#0d3436;--forest:#062c31;--forest2:#0a4142;--mint:#aef4bf;--sea:#1a837e;--pale:#f3f8f5;--bg:#f8faf8;--line:#dfe9e5;--muted:#657c79;--orange:#cb6d35;--orange-bg:#fff5e9;--white:#fff;--shadow:0 8px 34px rgba(13,52,54,.045)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--bg);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;line-height:1.5}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #20a49a;outline-offset:3px}.container{max-width:1200px;margin:0 auto;padding:0 28px}.nav-wrap{background:var(--forest);color:#e7f6f1;border-bottom:1px solid #275a5b}.nav{height:79px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:850;font-size:24px;letter-spacing:-1px}.logo-symbol{width:33px;height:33px;border-radius:11px;background:#b3f0c5;color:var(--forest);display:grid;place-items:center;font-size:25px;transform:rotate(-15deg)}.logo-light{color:#a7ebbc}.nav-right{display:flex;align-items:center;gap:29px}.nav-subtitle{font-size:13px;color:#a5c3bc}.nav-link{font-size:13px;font-weight:750;text-decoration:none;border:1px solid #487a72;border-radius:999px;padding:9px 16px}.hero{background:var(--forest);color:white;border-radius:0 0 24px 24px;padding:61px 64px 62px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,1fr);gap:20px;min-height:405px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:490px;height:490px;border:1px solid #477e70;border-radius:50%;right:-165px;top:-237px;opacity:.35}.eyebrow,.overline{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--sea);margin:0 0 11px}.eyebrow{color:#aff3c1;display:flex;align-items:center;gap:9px}.pulse-dot{height:8px;width:8px;border-radius:50%;background:#aff3c1;box-shadow:0 0 0 4px #aff3c121}.hero h1{font-size:clamp(36px,4.1vw,60px);line-height:1.11;letter-spacing:-2.2px;margin:21px 0 17px;font-weight:800}.hero h1 em{font-style:normal;color:#b1efbf}.hero p{max-width:560px;color:#c1d9d3;font-size:15px;line-height:1.85;margin:0}.hero-pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.hero-pills span{border:1px solid #3e6967;color:#c6e2d9;padding:7px 11px;border-radius:22px;font-size:11px;font-weight:650}.hero-side{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}.water-circle{width:206px;height:206px;border-radius:50%;border:1px dashed #477e70;display:grid;place-items:center;position:relative;background:radial-gradient(circle at center,#1760627a,#07363b44 65%,transparent 66%)}.water-circle:before,.water-circle:after{content:"";position:absolute;border:1px solid #2b6c68;border-radius:50%}.water-circle:before{inset:15px}.water-circle:after{inset:36px}.water-symbol{font-size:115px;color:#b1efbf;line-height:1;z-index:1;transform:scaleX(.8)}.droplet{position:absolute;z-index:2;font-size:46px;filter:drop-shadow(0 8px 14px #031d20);top:74px}.hero-side-caption{font-size:10px;letter-spacing:1.4px;color:#91beb5;text-align:center;margin-top:17px}.hero-side-caption strong{display:block;letter-spacing:.2px;color:white;font-size:13px;margin-top:4px}.demo-bar{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 3px 0;color:#6b817b;font-size:12px}.demo-chip{background:#e4f6e9;color:#16835e;font-weight:850;letter-spacing:1px;font-size:9px;border-radius:6px;padding:6px 8px;margin-right:7px}.text-button{border:0;background:none;color:#1b7f76;text-decoration:underline;font-weight:700;white-space:nowrap;font-size:12px}.section-header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:43px 0 22px}.section-header h2,.about h2{font-size:30px;letter-spacing:-.9px;margin:0}.section-intro{color:var(--muted);font-size:13px;margin:5px 0 0}.header-actions{display:flex;align-items:end;gap:12px}.select-wrap{display:flex;flex-direction:column;gap:4px;font-weight:700;color:#627e78;font-size:11px}.select-wrap select{min-width:170px}.btn,select,input{border-radius:9px;transition:border-color .15s,background .15s}.btn{font-weight:750;font-size:12px;white-space:nowrap;padding:11px 16px;border:1px solid transparent}.btn-outline{background:#fff;border-color:#cbdcd6;color:#1a5555}.btn-outline:hover,.btn-quiet:hover{background:#eaf4ed}.btn-primary{background:#0b655e;color:white}.btn-primary:hover{background:#084f4d}.btn-quiet{background:#eaf2ee;color:#26615d}.btn-small{padding:8px 12px}select,input{background:white;border:1px solid #d5e2dc;color:#254845;padding:10px 12px;width:100%;min-height:42px}input::placeholder{color:#a4b6b2}label{font-size:12px;font-weight:700;color:#476a65}.hidden{display:none!important}.panel{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.property-panel{padding:20px;margin-bottom:19px}.panel-title{display:flex;justify-content:space-between;align-items:center}.panel-title h3{margin:0 0 14px}.icon-button{background:#edf4f0;border:0;border-radius:50%;font-size:25px;width:30px;height:30px;line-height:1;color:var(--ink)}.property-form{display:grid;grid-template-columns:1.1fr .9fr 1fr 1fr auto;gap:10px;align-items:end}.property-form label{display:grid;gap:6px}.muted{color:var(--muted)}.small{font-size:11px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat{min-height:148px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:19px 21px}.stat-top{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#607a75;font-size:12px;font-weight:650}.stat-icon{font-size:18px;font-weight:800;color:var(--sea)}.alert-icon{color:var(--orange)}.stat strong{display:block;letter-spacing:-1.5px;font-size:33px;margin:12px 0 3px;line-height:1.1}.stat small{font-size:10px;color:#8a9d96}.dashboard-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:17px;margin-top:19px}.dashboard-grid.second-grid{grid-template-columns:1.05fr 1fr}.dashboard-grid>.panel{padding:25px;min-width:0}.panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.panel-heading h3{font-size:19px;line-height:1.35;letter-spacing:-.4px;margin:0}.tiny-chip{font-size:10px;color:#417e74;background:#edf6ef;padding:6px 8px;border-radius:6px;font-weight:700;white-space:nowrap}.chart-key{display:flex;gap:19px;font-size:10px;color:#718881;margin:24px 0 16px}.key-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1a9a8a;margin-right:4px}.key-orange{background:#e6a35a}.bar-chart{min-height:233px;display:flex;flex-direction:column;gap:15px;padding:9px 0}.bar-row{display:grid;grid-template-columns:90px 1fr 55px;gap:11px;align-items:center}.bar-label{color:#58736c;font-size:11px;white-space:nowrap}.bar-track{height:19px;background:#edf3ef;border-radius:4px;overflow:hidden}.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,#1c9a89,#67c5b6);min-width:4px}.bar-fill.high{background:linear-gradient(90deg,#d88a4d,#f7bd73)}.bar-value{text-align:right;font-weight:800;font-size:11px;color:#1e5c56}.chart-footer,.history-note{font-size:11px;color:#8a9e98;margin-top:18px}.count-badge{display:inline-grid;place-items:center;background:#e9f7ea;color:#277d5a;border-radius:50%;min-width:32px;height:32px;font-size:13px;font-weight:850}.signal-list{display:flex;flex-direction:column;gap:11px;min-height:223px;margin-top:24px}.signal{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #e6ede6;border-radius:10px;background:#fafcfb}.signal.warn{border-color:#f5ddc7;background:#fffbf5}.signal-icon{flex-shrink:0;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#e5f7ee;color:#22866d;font-size:14px;font-weight:800}.signal.warn .signal-icon{color:#ab662f;background:#fbe9da}.signal b{font-size:12px;display:block;line-height:1.4}.signal p{font-size:11px;color:#738781;margin:3px 0 0;line-height:1.55}.small-notice{font-size:10px;background:#f6f8f5;border-radius:8px;padding:10px 12px;line-height:1.6;color:#77908b;margin-top:8px}.round-icon{font-size:20px;border-radius:50%;background:#edf9ef;width:32px;height:32px;text-align:center;color:#44866b}.form-intro{font-size:12px;color:#78908b;line-height:1.7;margin:18px 0 20px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}.form-two{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}.form-actions{display:flex;gap:9px;align-items:center;margin-top:9px}.form-feedback{font-size:12px;line-height:1.5;min-height:0}.form-feedback.error{color:#b84b36;margin:8px 0}.form-feedback.ok{color:#188568;margin:8px 0}.comparison-list{display:flex;flex-direction:column;gap:16px;margin-top:30px}.comparison-item{display:flex;align-items:center;gap:15px}.object-icon{height:37px;width:37px;border-radius:10px;display:grid;place-items:center;background:#e5f4ef;color:#207869;flex-shrink:0;font-size:19px}.comparison-main{flex:1;min-width:0}.comparison-main .topline{display:flex;align-items:center;justify-content:space-between;gap:10px}.comparison-main b{font-size:12px}.comparison-main small{color:#71867f;font-size:11px}.mini-track{height:6px;background:#eef4f0;border-radius:6px;margin-top:9px;overflow:hidden}.mini-progress{background:#3aa794;height:100%;border-radius:6px}.compare-tip{display:flex;gap:13px;border:1px solid #d7ede1;background:#f3faf6;border-radius:10px;padding:16px;margin-top:31px}.tip-icon{font-size:21px;color:#1b8874}.compare-tip p{font-size:12px;color:#5a7d73;line-height:1.7;margin:0}.compare-tip b{color:#225a50}.history-panel{margin-top:19px;padding:26px}.history-heading{align-items:center}.history-heading .muted{font-size:11px;margin:6px 0 0}.data-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.file-btn{position:relative;cursor:pointer;display:inline-flex;align-items:center}.file-btn input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}.table-scroll{width:100%;overflow-x:auto;margin-top:24px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:11px}th{text-align:left;color:#7d958b;background:#f7faf7;font-size:10px;font-weight:800;padding:14px 12px;letter-spacing:.2px}td{border-bottom:1px solid #edf2ed;padding:16px 12px;color:#436c63}td strong{color:#20594f}.table-obj-name{display:block;font-weight:800}.table-obj-city{display:block;color:#93a39e;font-size:10px}.table-badge{display:inline-block;padding:5px 8px;border-radius:6px;background:#edf7ed;color:#308365;font-size:10px;font-weight:750}.table-badge.warn{background:#fff1df;color:#ad6635}.row-actions{display:flex;gap:5px}.row-actions button{font-size:10px;border:1px solid #dae6df;background:#fff;color:#407d72;border-radius:6px;padding:5px 7px}.row-actions button.delete{color:#a35b45}.empty{text-align:center;color:#8d9d96;padding:30px}.about{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:74px 6px 70px}.about h2{max-width:280px;line-height:1.25}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.steps>div{border-top:2px solid #b7e6d4;padding-top:18px}.steps span{font-size:12px;font-weight:850;color:#399d83}.steps h4{font-size:14px;margin:12px 0 7px}.steps p{font-size:11px;line-height:1.75;color:#718981;margin:0}.footer{background:#092c30;color:#aac4bb;padding:25px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer b{color:#b8efc8}.empty-chart{font-size:12px;color:#92a9a0;padding:66px 10px;text-align:center}.notice-success{color:#24846e}
+@media(max-width:1000px){.property-form{grid-template-columns:repeat(2,1fr)}.property-form .btn{align-self:end}.dashboard-grid,.dashboard-grid.second-grid{grid-template-columns:1fr}.hero{padding:50px 45px}.hero-side{opacity:.9}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.container{padding:0 17px}.nav{height:66px}.nav-subtitle{display:none}.nav-right{gap:8px}.hero{padding:42px 24px;display:block;border-radius:0 0 15px 15px;min-height:0}.hero h1{font-size:35px;letter-spacing:-1.5px}.hero-side{display:none}.eyebrow{font-size:9px;letter-spacing:1px}.hero-pills{margin-top:22px}.hero-pills span{font-size:10px}.demo-bar{align-items:flex-start;flex-direction:column;gap:4px;font-size:11px}.section-header{align-items:stretch;flex-direction:column;padding-top:29px}.section-header h2{font-size:27px}.header-actions{justify-content:space-between;align-items:flex-end}.select-wrap{flex:1}.select-wrap select{min-width:0}.header-actions .btn{white-space:nowrap;font-size:11px;padding:10px}.stats{gap:9px}.stat{padding:17px 12px;min-height:125px}.stat strong{font-size:26px}.stat-top{font-size:10px}.stat small{font-size:9px}.dashboard-grid>.panel{padding:19px}.bar-row{grid-template-columns:72px 1fr 42px;gap:7px}.form-two{gap:10px}.history-panel{padding:19px}.history-heading{align-items:flex-start;flex-direction:column}.about{grid-template-columns:1fr;padding:53px 4px;gap:26px}.steps{grid-template-columns:1fr;gap:23px}.steps>div{padding-top:10px}.footer-inner{flex-direction:column;gap:7px}.property-form{grid-template-columns:1fr}.panel-heading h3{font-size:18px}}
+
+</style>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Glavna navigacija">
+      <a class="logo" href="#pocetak" aria-label="KapPoKap početna"><span class="logo-symbol" aria-hidden="true">◈</span><span>Kap<span class="logo-light">Po</span>Kap</span></a>
+      <div class="nav-right"><span class="nav-subtitle">Zelena agenda × turizam</span><a class="nav-link" href="#kako-radi">Kako radi <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+
+  <main id="pocetak" class="container">
+    <section class="hero" aria-labelledby="mainTitle">
+      <div class="hero-text">
+        <div class="eyebrow"><span class="pulse-dot"></span> STUDENTSKI PROJEKAT · SAVREMENE TEHNOLOGIJE</div>
+        <h1 id="mainTitle">Manje rasipanja.<br><em>Više sačuvanih kapi.</em></h1>
+        <p>Prati potrošnju vode u apartmanima i vilama, uporedi je sa brojem ostvarenih noćenja i prepoznaj periode koje vrijedi dodatno provjeriti.</p>
+        <div class="hero-pills"><span>◌ Evidencija brojila</span><span>⌁ Potrošnja po noćenju</span><span>⚑ Rani signali odstupanja</span></div>
+      </div>
+      <div class="hero-side" aria-label="Ilustracija praćenja potrošnje"><div class="water-circle"><div class="water-symbol">◉</div><div class="droplet">💧</div></div><div class="hero-side-caption">SAZNAJ ŠTA SE DEŠAVA <strong>između dva očitavanja</strong></div></div>
+    </section>
+
+    <div class="demo-bar"><div><span class="demo-chip">DEMO</span> <span>Učitani su izmišljeni podaci kako bi se funkcije odmah vidjele.</span></div><button type="button" class="text-button" id="resetDemo">Vrati demo podatke ↺</button></div>
+
+    <section class="section-header" aria-label="Odabir objekta"><div><p class="overline">KONTROLNA TABLA</p><h2>Pregled potrošnje</h2><p class="section-intro">Uporedi stvarnu evidenciju sa ciljem koji sam/a postaviš.</p></div><div class="header-actions"><label class="select-wrap" for="propertyFilter"><span>Objekat</span><select id="propertyFilter" aria-label="Filtriraj po objektu"></select></label><button class="btn btn-outline" id="togglePropertyForm" type="button" aria-expanded="false" aria-controls="propertyPanel">+ Novi objekat</button></div></section>
+
+    <section class="property-panel panel hidden" id="propertyPanel" aria-label="Novi turistički objekat">
+      <div class="panel-title"><h3>Dodaj objekat</h3><button id="closePropertyForm" class="icon-button" type="button" aria-label="Zatvori">×</button></div>
+      <form id="propertyForm" class="property-form">
+        <label>Naziv objekta <input type="text" id="propertyName" required maxlength="55" placeholder="npr. Apartman Stari grad"></label>
+        <label>Mjesto <input type="text" id="propertyCity" required maxlength="45" placeholder="npr. Kotor"></label>
+        <label>Cilj (L / noćenju gosta) <input type="number" id="propertyGoal" min="1" max="5000" step="1" value="220" required></label>
+        <label>Prag bez gostiju (L) <input type="number" id="propertyIdleLimit" min="0" max="50000" step="1" value="100" required></label>
+        <button class="btn btn-primary" type="submit">Sačuvaj objekat</button>
+      </form><p class="muted small">Ciljevi su korisnička podešavanja, ne zvanični ekološki standardi.</p>
+    </section>
+
+    <section class="stats" aria-label="Pokazatelji potrošnje">
+      <article class="stat"><div class="stat-top"><span>Ukupno evidentirano</span><span class="stat-icon">≈</span></div><strong id="statLiters">—</strong><small>litara vode u unesenim intervalima</small></article>
+      <article class="stat"><div class="stat-top"><span>Po noćenju gosta</span><span class="stat-icon">↗</span></div><strong id="statPerGuest">—</strong><small>litara / ostvarenom noćenju gosta</small></article>
+      <article class="stat"><div class="stat-top"><span>Periodi za provjeru</span><span class="stat-icon alert-icon">!</span></div><strong id="statSignals">—</strong><small>pravila mogu ukazati na odstupanja</small></article>
+      <article class="stat"><div class="stat-top"><span>Bez noćenja</span><span class="stat-icon">◌</span></div><strong id="statIdle">—</strong><small>litara u intervalima bez gostiju</small></article>
+    </section>
+
+    <div class="dashboard-grid">
+      <section class="panel chart-panel" aria-labelledby="chartTitle"><div class="panel-heading"><div><p class="overline">TREND</p><h3 id="chartTitle">Potrošnja po noćenju</h3></div><span class="tiny-chip">L / noćenju gosta</span></div><div class="chart-key"><span><i class="key-dot"></i> Potrošnja</span><span><i class="key-dot key-orange"></i> Iznad cilja</span></div><div id="chart" class="bar-chart" role="img" aria-label="Grafikon litara po noćenju gosta za posljednje periode sa gostima"></div><p class="chart-footer">Prikazani su posljednji evidentirani intervali sa gostima. Intervali bez gostiju provjeravaju se posebno.</p></section>
+      <section class="panel alerts-panel" aria-labelledby="signalsTitle"><div class="panel-heading"><div><p class="overline">PAMETNI SIGNALI</p><h3 id="signalsTitle">Šta vrijedi provjeriti?</h3></div><span id="signalCount" class="count-badge">0</span></div><div id="signalList" class="signal-list" aria-live="polite"></div><div class="small-notice">Signal nije dokaz curenja. Potrošnja može biti povezana i sa čišćenjem, zalivanjem ili održavanjem.</div></section>
+    </div>
+
+    <div class="dashboard-grid second-grid">
+      <section class="panel input-panel" id="unos" aria-labelledby="formTitle"><div class="panel-heading"><div><p class="overline">NOVA EVIDENCIJA</p><h3 id="formTitle">Očitavanje vodomjera</h3></div><span class="round-icon">＋</span></div><p class="form-intro">Unesi stanje brojila na početku i kraju perioda, kao i ukupan broj noćenja gostiju u tom intervalu.</p>
+        <form id="readingForm" novalidate>
+          <input id="editId" type="hidden">
+          <div class="field"><label for="readingProperty">Turistički objekat</label><select id="readingProperty" required></select></div>
+          <div class="form-two"><div class="field"><label for="fromDate">Od datuma</label><input id="fromDate" type="date" required></div><div class="field"><label for="toDate">Do datuma</label><input id="toDate" type="date" required></div></div>
+          <div class="form-two"><div class="field"><label for="meterStart">Početno stanje (m³)</label><input id="meterStart" type="number" min="0" max="100000000" step="0.001" placeholder="npr. 120.200" required></div><div class="field"><label for="meterEnd">Krajnje stanje (m³)</label><input id="meterEnd" type="number" min="0" max="100000000" step="0.001" placeholder="npr. 121.550" required></div></div>
+          <div class="form-two"><div class="field"><label for="guestNights">Noćenja gostiju <span title="Dva gosta × tri noći = šest noćenja gostiju">ⓘ</span></label><input id="guestNights" type="number" min="0" max="100000" step="1" placeholder="npr. 6" required></div><div class="field"><label for="readingNote">Napomena (opciono)</label><input id="readingNote" type="text" maxlength="150" placeholder="npr. promjena gostiju"></div></div>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit" id="submitReading">+ Sačuvaj period</button><button class="btn btn-quiet hidden" id="cancelEdit" type="button">Otkaži izmjenu</button></div>
+        </form>
+      </section>
+      <section class="panel compare-panel" aria-labelledby="compareTitle"><div class="panel-heading"><div><p class="overline">POREĐENJE</p><h3 id="compareTitle">Objekti u fokusu</h3></div><span class="tiny-chip">ukupni prosjek</span></div><div id="propertyComparison" class="comparison-list"></div><div class="compare-tip"><span class="tip-icon">✳</span><p><b>Zašto po noćenju?</b><br>Ukupna potrošnja sama po sebi ne govori dovoljno — objekat sa više gostiju prirodno koristi više vode. Ovaj odnos omogućava korisnije poređenje.</p></div></section>
+    </div>
+
+    <section class="panel history-panel" aria-labelledby="historyTitle"><div class="panel-heading history-heading"><div><p class="overline">DNEVNIK MJERENJA</p><h3 id="historyTitle">Evidentirani periodi</h3><p class="muted">Podaci se automatski čuvaju samo u ovom pregledaču.</p></div><div class="data-actions"><button type="button" class="btn btn-outline btn-small" id="exportCsv">Izvezi CSV ↓</button><button type="button" class="btn btn-outline btn-small" id="exportJson">Rezervna kopija ↓</button><label class="btn btn-outline btn-small file-btn" for="importJson">Uvezi JSON ↑<input type="file" id="importJson" accept=".json,application/json"></label></div></div><div class="table-scroll"><table><thead><tr><th>Period</th><th>Objekat</th><th>Voda</th><th>Noćenja</th><th>L / noćenju</th><th>Signal</th><th>Akcije</th></tr></thead><tbody id="historyBody"></tbody></table></div><p class="history-note">Noćenje gosta znači 1 osoba × 1 noć. Za period bez gostiju prikazuje se „—” umjesto dijeljenja sa nulom.</p></section>
+
+    <section id="kako-radi" class="about"><div><p class="overline">KAKO SE KORISTI</p><h2>Od dva broja do jasnijeg uvida.</h2></div><div class="steps"><div><span>01</span><h4>Očitaj vodomjer</h4><p>Zapiši početno i krajnje stanje brojila u kubnim metrima.</p></div><div><span>02</span><h4>Dodaj noćenja</h4><p>Upiši zbir noćenja svih gostiju u tom periodu, uključujući nulu.</p></div><div><span>03</span><h4>Provjeri signal</h4><p>Uporedi rezultate sa svojim ciljem i istraži neuobičajene periode.</p></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span><b>KapPoKap</b> · studentski prototip · Zelena agenda</span><span>Bez automatskog očitavanja • Bez servera • Bez tvrdnje o stvarnom curenju</span></div></footer>
+  <script>
+/* KapPoKap: čista poslovna logika koju mogu koristiti aplikacija i testovi. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  root.KPK = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+  const MS_DAY = 24 * 60 * 60 * 1000;
+  const round = (v, d = 1) => Number(v.toFixed(d));
+  function validISO(value) { return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value + 'T00:00:00Z')) && new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) === value; }
+  function intervalDays(record) { return Math.round((Date.parse(record.to + 'T00:00:00Z') - Date.parse(record.from + 'T00:00:00Z')) / MS_DAY); }
+  function liters(record) { return Math.max(0, round((record.meterEnd - record.meterStart) * 1000)); }
+  function litersPerNight(record) { return record.guestNights > 0 ? round(liters(record) / record.guestNights) : null; }
+  function median(values) { if (!values.length) return null; const a = [...values].sort((a,b) => a-b); const n = Math.floor(a.length/2); return a.length % 2 ? a[n] : (a[n-1] + a[n])/2; }
+  function validateRecord(record, existing, properties, excludedId) {
+    const problems=[];
+    if (!properties.some(p => p.id === record.propertyId)) problems.push('Izaberi postojeći objekat.');
+    if (!validISO(record.from) || !validISO(record.to) || record.from >= record.to) problems.push('Početni datum mora biti prije završnog datuma.');
+    if (![record.meterStart, record.meterEnd].every(v => Number.isFinite(v) && v >= 0) || record.meterEnd < record.meterStart) problems.push('Krajnje stanje brojila ne smije biti manje od početnog.');
+    if (!Number.isInteger(record.guestNights) || record.guestNights < 0 || record.guestNights > 100000) problems.push('Noćenja gostiju moraju biti nenegativan cijeli broj.');
+    if (typeof record.note !== 'string' || record.note.length > 150) problems.push('Napomena mora imati najviše 150 znakova.');
+    if (validISO(record.from) && validISO(record.to)) {
+      if (existing.some(e => e.id !== excludedId && e.propertyId === record.propertyId && e.from < record.to && e.to > record.from)) problems.push('Za ovaj objekat već postoji preklapajući period.');
+    }
+    return problems;
+  }
+  function validateProperty(p, existing) {
+    const issues=[];
+    if (!p.name || !p.name.trim() || p.name.length > 55) issues.push('Naziv objekta je obavezan (do 55 znakova).');
+    if (!p.city || !p.city.trim() || p.city.length > 45) issues.push('Mjesto je obavezno (do 45 znakova).');
+    if (!Number.isFinite(p.goal) || p.goal < 1 || p.goal > 5000) issues.push('Cilj mora biti između 1 i 5000 L.');
+    if (!Number.isFinite(p.idleLimit) || p.idleLimit < 0 || p.idleLimit > 50000) issues.push('Prag bez gostiju mora biti od 0 do 50000 L.');
+    if (existing.some(x => x.name.trim().toLowerCase() === p.name.trim().toLowerCase())) issues.push('Objekat sa tim nazivom već postoji.');
+    return issues;
+  }
+  function signalsFor(record, records, property) {
+    const alerts=[];
+    if (!property) return alerts;
+    const l=liters(record), lpn=litersPerNight(record);
+    if (record.guestNights === 0 && l > property.idleLimit) alerts.push({type:'idle', title:'Potrošnja bez gostiju', detail:`${l.toLocaleString('sr-ME')} L u periodu bez evidentiranih noćenja. Provjeri čišćenje, zalivanje i eventualno curenje.`, priority:1});
+    if (lpn !== null && lpn > property.goal) alerts.push({type:'goal', title:'Iznad postavljenog cilja', detail:`${lpn.toLocaleString('sr-ME')} L/noćenju; korisnički cilj za ovaj objekat je ${property.goal} L.`, priority:2});
+    const peers=records.filter(r => r.id !== record.id && r.propertyId === record.propertyId && r.guestNights > 0).map(litersPerNight).filter(n => n !== null);
+    const base=median(peers);
+    if (lpn !== null && peers.length >= 3 && base > 0 && lpn > base*1.6) alerts.push({type:'baseline',title:'Odstupanje od ostalih intervala',detail:`${lpn.toLocaleString('sr-ME')} L/noćenju je preko 60% iznad medijane ostalih evidentiranih intervala (${round(base)} L).`,priority:3});
+    return alerts;
+  }
+  function summary(records, properties) {
+    const allLiters=round(records.reduce((s,r)=>s+liters(r),0));
+    const nightCount=records.reduce((s,r)=>s+r.guestNights,0);
+    const idleLiters=round(records.filter(r=>r.guestNights===0).reduce((s,r)=>s+liters(r),0));
+    const signalRecords=records.filter(r=>signalsFor(r,records,properties.find(p=>p.id===r.propertyId)).length).length;
+    return {allLiters, nightCount, litersPerNight:nightCount ? round(allLiters-idleLiters)/nightCount : null, idleLiters, signalRecords};
+  }
+  return {validISO,intervalDays,liters,litersPerNight,median,validateRecord,validateProperty,signalsFor,summary,round};
+});
+
+</script>
+  <script>
+(function () {
+'use strict';
+const STORAGE_KEY = 'kappokap_v1';
+const K = window.KPK;
+const $ = id => document.getElementById(id);
+const sample = () => ({
+  properties:[
+    {id:'villa-jadran', name:'Vila Jadran', city:'Kotor', goal:220, idleLimit:100},
+    {id:'apartman-bor', name:'Apartman Bor', city:'Budva', goal:190, idleLimit:80}
+  ],
+  readings:[
+    {id:'j1', propertyId:'villa-jadran', from:'2026-07-01', to:'2026-07-04', meterStart:120.200, meterEnd:121.380, guestNights:6, note:'Tri noći, dva gosta'},
+    {id:'j2', propertyId:'villa-jadran', from:'2026-07-04', to:'2026-07-08', meterStart:121.380, meterEnd:123.340, guestNights:12, note:'Četiri noći, tri gosta'},
+    {id:'j3', propertyId:'villa-jadran', from:'2026-07-08', to:'2026-07-09', meterStart:123.340, meterEnd:123.700, guestNights:0, note:'Bez gostiju; čišćenje'},
+    {id:'j4', propertyId:'villa-jadran', from:'2026-07-09', to:'2026-07-12', meterStart:123.700, meterEnd:125.560, guestNights:6, note:'Provjeriti slavinu'},
+    {id:'j5', propertyId:'villa-jadran', from:'2026-07-12', to:'2026-07-16', meterStart:125.560, meterEnd:127.420, guestNights:12, note:'Uobičajena potrošnja'},
+    {id:'j6', propertyId:'villa-jadran', from:'2026-07-16', to:'2026-07-19', meterStart:127.420, meterEnd:128.590, guestNights:6, note:''},
+    {id:'b1', propertyId:'apartman-bor', from:'2026-08-02', to:'2026-08-05', meterStart:61.000, meterEnd:61.890, guestNights:6, note:''},
+    {id:'b2', propertyId:'apartman-bor', from:'2026-08-05', to:'2026-08-09', meterStart:61.890, meterEnd:63.050, guestNights:8, note:''},
+    {id:'b3', propertyId:'apartman-bor', from:'2026-08-09', to:'2026-08-11', meterStart:63.050, meterEnd:63.130, guestNights:0, note:'Servis'},
+    {id:'b4', propertyId:'apartman-bor', from:'2026-08-11', to:'2026-08-14', meterStart:63.130, meterEnd:64.220, guestNights:6, note:''}
+  ]
+});
+let state=load();
+let selected='all';
+function newId(prefix) { return prefix + Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function normalize(source) {
+ if(!source || !Array.isArray(source.properties) || !Array.isArray(source.readings)) throw new Error('Neispravna struktura podataka.');
+ if(source.properties.length>100 || source.readings.length>10000) throw new Error('Fajl sadrži previše zapisa.');
+ const properties = source.properties.map(p=>({id:String(p.id),name:String(p.name),city:String(p.city),goal:Number(p.goal),idleLimit:Number(p.idleLimit)}));
+ const readings = source.readings.map(r=>({id:String(r.id),propertyId:String(r.propertyId),from:String(r.from),to:String(r.to),meterStart:Number(r.meterStart),meterEnd:Number(r.meterEnd),guestNights:Number(r.guestNights),note:String(r.note || '')}));
+ if(new Set(properties.map(p=>p.id)).size!==properties.length || new Set(readings.map(r=>r.id)).size!==readings.length) throw new Error('Duplirani identifikatori u fajlu.');
+ properties.forEach((p,i)=>{const err=K.validateProperty(p,properties.filter((_,j)=>i!==j));if(err.length)throw new Error(err[0]);});
+ readings.forEach((r,i)=>{const err=K.validateRecord(r,readings.filter((_,j)=>i!==j),properties,r.id);if(err.length) throw new Error(err[0]);});
+ return {properties,readings};
+}
+function load(){try {const s=localStorage.getItem(STORAGE_KEY);return s?normalize(JSON.parse(s)):sample();} catch(e){console.warn('KapPoKap: nevažeće ili nedostupno lokalno skladište',e);return sample();}}
+function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(e){alert('Podaci nijesu sačuvani. Provjeri dozvole ili slobodan prostor u pregledaču.');}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const fmt=n=>Number(n).toLocaleString('sr-ME',{maximumFractionDigits:1});
+function shortDate(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.';}
+function getProperty(id){return state.properties.find(p=>p.id===id);}
+function filtered(){return state.readings.filter(r=>selected==='all'||r.propertyId===selected).sort((a,b)=>b.to.localeCompare(a.to)||a.id.localeCompare(b.id));}
+function selectOptions(){let opt='<option value="all">Svi objekti</option>';for(const p of state.properties)opt+=`<option value="${esc(p.id)}">${esc(p.name)} · ${esc(p.city)}</option>`;$('propertyFilter').innerHTML=opt;$('propertyFilter').value=state.properties.some(p=>p.id===selected)?selected:'all';$('readingProperty').innerHTML='<option value="">Izaberi objekat</option>'+state.properties.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('');if(selected!=='all')$('readingProperty').value=selected;}
+function renderStats(){const s=K.summary(filtered(),state.properties);$('statLiters').textContent=fmt(s.allLiters)+' L';$('statPerGuest').textContent=s.litersPerNight===null?'—':fmt(s.litersPerNight)+' L';$('statSignals').textContent=fmt(s.signalRecords);$('statIdle').textContent=fmt(s.idleLiters)+' L';}
+function renderChart(){const entries=filtered().filter(r=>r.guestNights>0).slice(0,7).reverse();if(!entries.length){$('chart').innerHTML='<div class="empty-chart">Dodaj periode sa gostima da bi se prikazao grafikon.</div>';return;}
+const max=Math.max(1,...entries.map(K.litersPerNight));$('chart').innerHTML=entries.map(r=>{const p=getProperty(r.propertyId),v=K.litersPerNight(r),high=v>p.goal;return `<div class="bar-row" title="${esc(p.name)}: ${fmt(v)} L po noćenju gosta"><span class="bar-label">${shortDate(r.to)} <small>${esc(p.city.slice(0,4))}</small></span><div class="bar-track"><div class="bar-fill ${high?'high':''}" style="width:${Math.max(2,v/max*100)}%"></div></div><span class="bar-value">${fmt(v)} L</span></div>`;}).join('');}
+function renderSignals(){const arr=[];for(const r of filtered()){const p=getProperty(r.propertyId);for(const sig of K.signalsFor(r,state.readings,p)){arr.push({r,p,...sig});}}arr.sort((a,b)=>a.priority-b.priority||b.r.to.localeCompare(a.r.to));$('signalCount').textContent=String(arr.length);$('signalList').innerHTML=arr.length?arr.slice(0,4).map(s=>`<div class="signal warn"><div class="signal-icon">!</div><div><b>${esc(s.title)} · ${esc(s.p.name)}</b><p>${esc(s.detail)} <span class="muted">(${shortDate(s.r.from)}–${shortDate(s.r.to)})</span></p></div></div>`).join(''):'<div class="signal"><div class="signal-icon">✓</div><div><b>Nema prekoračenja po zadatim pravilima.</b><p>Ovo nije garancija da nema gubitka vode.</p></div></div>';}
+function renderComparison(){const pList=state.properties.map(p=>{const data=state.readings.filter(r=>r.propertyId===p.id);const s=K.summary(data,state.properties);return {p,s};});const max=Math.max(1,...pList.map(o=>o.s.litersPerNight||0));$('propertyComparison').innerHTML=pList.map(({p,s})=>`<div class="comparison-item"><div class="object-icon">⌂</div><div class="comparison-main"><div class="topline"><span><b>${esc(p.name)}</b><br><small>${esc(p.city)} · cilj ${fmt(p.goal)} L</small></span><b>${s.litersPerNight===null?'—':fmt(s.litersPerNight)+' L'}</b></div><div class="mini-track"><div class="mini-progress" style="width:${s.litersPerNight===null?0:s.litersPerNight/max*100}%"></div></div></div></div>`).join('');}
+function renderHistory(){const rows=filtered();$('historyBody').innerHTML=rows.length?rows.map(r=>{const p=getProperty(r.propertyId),sn=K.signalsFor(r,state.readings,p),lpn=K.litersPerNight(r);return `<tr><td><strong>${shortDate(r.from)} – ${shortDate(r.to)}</strong><br><span class="muted">${K.intervalDays(r)} dana</span></td><td><span class="table-obj-name">${esc(p.name)}</span><span class="table-obj-city">${esc(p.city)}</span></td><td><strong>${fmt(K.liters(r))} L</strong></td><td>${fmt(r.guestNights)}</td><td>${lpn===null?'—':fmt(lpn)+' L'}</td><td><span class="table-badge ${sn.length?'warn':''}">${sn.length?'Provjeriti':'U okviru pravila'}</span></td><td><div class="row-actions"><button type="button" data-action="edit" data-id="${esc(r.id)}">Uredi</button><button type="button" class="delete" data-action="delete" data-id="${esc(r.id)}">Obriši</button></div></td></tr>`;}).join(''):'<tr><td class="empty" colspan="7">Nema evidencije za ovaj objekat. Dodaj prvo očitavanje.</td></tr>';}
+function render(){selectOptions();renderStats();renderChart();renderSignals();renderComparison();renderHistory();}
+function feedback(message,error){const el=$('formFeedback');el.textContent=message;el.className='form-feedback '+(error?'error':'ok');}
+function resetForm(){ $('readingForm').reset();$('editId').value='';$('formTitle').textContent='Očitavanje vodomjera';$('submitReading').textContent='+ Sačuvaj period';$('cancelEdit').classList.add('hidden');feedback('',false);if(selected!=='all')$('readingProperty').value=selected;}
+$('propertyFilter').addEventListener('change', e=>{selected=e.target.value;render();if(!$('editId').value && selected!=='all')$('readingProperty').value=selected;});
+$('togglePropertyForm').addEventListener('click',()=>{const open=$('propertyPanel').classList.toggle('hidden')===false;$('togglePropertyForm').setAttribute('aria-expanded',String(open));if(open)$('propertyName').focus();});
+$('closePropertyForm').addEventListener('click',()=>{$('propertyPanel').classList.add('hidden');$('togglePropertyForm').setAttribute('aria-expanded','false');});
+$('propertyForm').addEventListener('submit',e=>{e.preventDefault();const p={id:newId('p_'),name:$('propertyName').value.trim(),city:$('propertyCity').value.trim(),goal:Number($('propertyGoal').value),idleLimit:Number($('propertyIdleLimit').value)};const errors=K.validateProperty(p,state.properties);if(errors.length){alert(errors.join('\n'));return;}state.properties.push(p);persist();selected=p.id;render();$('propertyForm').reset();$('propertyGoal').value=220;$('propertyIdleLimit').value=100;$('propertyPanel').classList.add('hidden');$('togglePropertyForm').setAttribute('aria-expanded','false');$('readingProperty').value=p.id;});
+$('readingForm').addEventListener('submit',e=>{e.preventDefault();const id=$('editId').value||newId('r_');const record={id,propertyId:$('readingProperty').value,from:$('fromDate').value,to:$('toDate').value,meterStart:Number($('meterStart').value),meterEnd:Number($('meterEnd').value),guestNights:Number($('guestNights').value),note:$('readingNote').value.trim()};if(!$('meterStart').value||!$('meterEnd').value||!$('guestNights').value){feedback('Popuni sva obavezna numerička polja.',true);return;}const errors=K.validateRecord(record,state.readings,state.properties,$('editId').value||undefined);if(errors.length){feedback(errors.join(' '),true);return;}
+ if($('editId').value){const index=state.readings.findIndex(x=>x.id===id);if(index===-1){feedback('Zapis nije pronađen.',true);return;}state.readings[index]=record;}else state.readings.push(record);
+ persist();selected=record.propertyId;resetForm();render();feedback('Period je uspješno sačuvan.',false);$('formFeedback').scrollIntoView({block:'nearest',behavior:'smooth'});
+});
+$('historyBody').addEventListener('click',e=>{const button=e.target.closest('button[data-action]');if(!button)return;const r=state.readings.find(x=>x.id===button.dataset.id);if(!r)return;if(button.dataset.action==='delete'){if(!confirm('Obrisati ovaj period?'))return;state.readings=state.readings.filter(x=>x.id!==r.id);persist();render();return;}if(button.dataset.action==='edit'){$('editId').value=r.id;$('readingProperty').value=r.propertyId;$('fromDate').value=r.from;$('toDate').value=r.to;$('meterStart').value=r.meterStart;$('meterEnd').value=r.meterEnd;$('guestNights').value=r.guestNights;$('readingNote').value=r.note;$('formTitle').textContent='Izmijeni očitavanje';$('submitReading').textContent='Sačuvaj izmjene';$('cancelEdit').classList.remove('hidden');feedback('Mijenjaš postojeći zapis.',false);$('unos').scrollIntoView({block:'start',behavior:'smooth'});}});
+$('cancelEdit').addEventListener('click',resetForm);
+$('resetDemo').addEventListener('click',()=>{if(!confirm('Zamijeniti sve lokalne podatke demonstracionim podacima?'))return;state=sample();selected='all';persist();resetForm();render();});
+function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function csvSafe(value){let v=String(value??'');if(/^[\s]*[=+\-@]/.test(v)) v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+$('exportCsv').addEventListener('click',()=>{const cols=['Od','Do','Objekat','Mjesto','Početno m3','Krajnje m3','Potrošnja L','Noćenja gostiju','L po noćenju','Napomena'];const rows=filtered().map(r=>{const p=getProperty(r.propertyId);return [r.from,r.to,p.name,p.city,r.meterStart,r.meterEnd,K.liters(r),r.guestNights,K.litersPerNight(r)??'',r.note]});download('KapPoKap_evidencija.csv','\ufeff'+[cols,...rows].map(row=>row.map(csvSafe).join(';')).join('\r\n'),'text/csv;charset=utf-8');});
+$('exportJson').addEventListener('click',()=>download('KapPoKap_rezervna_kopija.json',JSON.stringify(state,null,2),'application/json;charset=utf-8'));
+$('importJson').addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{if(file.size>1500000)throw new Error('Fajl je prevelik (maks. 1,5 MB).');const incoming=normalize(JSON.parse(await file.text()));if(!confirm('Uvezeni podaci će zamijeniti sve postojeće zapise u pregledaču. Nastaviti?'))return;state=incoming;selected='all';persist();resetForm();render();alert('Podaci su uspješno uvezeni.');}catch(err){alert('Uvoz nije uspio: '+err.message);}finally{e.target.value='';}});
+render();
+})();
+
+</script>
+</body>
+</html>
